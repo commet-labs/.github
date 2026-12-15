@@ -1,13 +1,7 @@
 # Contributing
 
-Thanks for your interest in Commet's open source projects.
+We welcome bug reports, feature requests, and questions. Search the repository's issues first. If you don't find a match, open a new issue.
 
-## Start with an issue
+For a bug, include the version you're using, steps to reproduce it, and what you expected to happen. Remove API keys and customer data from any examples.
 
-We review pull requests only for issues a maintainer has approved.
-
-1. Open an issue describing the bug or the change you want to make. Search existing issues first.
-2. We discuss it in the issue. If we agree on the change, a maintainer assigns the issue to you.
-3. Open a pull request that references it with `Closes #<issue number>` in the description.
-
-Pull requests without a referenced issue assigned to their author are closed automatically. Bug reports, reproductions and ideas are always welcome as issues.
+Only collaborators with write access can open pull requests. The team reviews issues and makes changes in the repository.
